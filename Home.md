@@ -6,14 +6,20 @@ The fresh started device from factory creates access point with name "Autoconnec
 
 # Device configuration
 When device started and connected to the WiFi - it displays on the screen own IP for the short time. User opens a browser on the PC or phone and types this IP. Example: http://192.168.1.63
+
 Configuration web page is opened and parameters can be set.
+
 Http address: address, where emoncms installed. Example: openenergymonitor.org
+
 Write API: Write API code. It can be taken from your emoncms account
+
 Voltage: voltage for power calculating. Example: 230
 
 # Firmware update
 Enter to DEVICE_IP/firmware. Example: http://192.168.1.63/firmware
+
 User: admin
 Password: admin
+
 You can upload a new firmware and device will write it and reboot.
 
