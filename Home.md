@@ -9,7 +9,7 @@ When device started and connected to the WiFi - it displays on the screen own IP
 
 Configuration web page is opened and parameters can be set.
 
-Http address: address, where emoncms installed. Example: openenergymonitor.org
+Http address: address, where emoncms installed. Example: emoncms.org
 
 Write API: Write API code. It can be taken from your emoncms account
 
